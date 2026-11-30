@@ -1,0 +1,505 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi evolución digital | Unidad 7</title>
+<style>
+:root {
+  --bg:#f3f6fb;
+  --panel:#ffffff;
+  --ink:#17243a;
+  --muted:#68778d;
+  --primary:#3457d5;
+  --secondary:#12a89a;
+  --border:#e2e8f0;
+  --soft:#edf1ff;
+  --shadow:0 8px 28px rgba(30,50,90,.07);
+}
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Inter,Arial,sans-serif;
+ background:var(--bg);color:var(--ink);
+ line-height:1.6;
+}
+header{
+ background:#17243a;color:white;padding:28px 7%;
+}
+header small{color:#aebde1;letter-spacing:2px}
+header h1{font-size:clamp(27px,4vw,42px);margin:12px 0}
+header p{max-width:750px;color:#d2daea}
+.container{max-width:1200px;margin:auto;padding:25px 20px}
+.hero{
+ display:grid;grid-template-columns:1.5fr 1fr;
+ gap:20px;margin-top:-5px;
+}
+.card{
+ background:var(--panel);border:1px solid var(--border);
+ border-radius:15px;padding:23px;box-shadow:var(--shadow);
+}
+.hero .highlight{
+ background:var(--primary);color:white;
+}
+.highlight p{color:#e0e7ff}
+.highlight h2{font-size:25px}
+.stats{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.stat{
+ background:rgba(255,255,255,.14);
+ padding:10px 15px;border-radius:10px;flex:1;
+}
+.stat strong{display:block;font-size:22px}
+.nav{
+ display:flex;gap:9px;overflow-x:auto;
+ margin:25px 0;padding-bottom:8px;
+}
+.nav button{
+ border:1px solid var(--border);background:white;
+ padding:12px 17px;border-radius:9px;cursor:pointer;
+ white-space:nowrap;font-weight:600;color:var(--ink);
+}
+.nav button.active{background:var(--primary);color:white}
+section{display:none;animation:appear .3s ease}
+section.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+h2{font-size:26px;margin-top:0}
+h3{font-size:18px}
+.subtitle{color:var(--muted);margin-top:-10px}
+.grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:17px;
+}
+.field{margin:15px 0}
+label{display:block;font-weight:600;margin-bottom:7px}
+input,select,textarea{
+ width:100%;padding:12px;border:1px solid var(--border);
+ border-radius:8px;font:inherit;background:white;color:var(--ink);
+}
+textarea{resize:vertical;min-height:90px}
+button.action{
+ background:var(--primary);color:white;border:0;
+ padding:12px 19px;border-radius:9px;cursor:pointer;
+ font-weight:600;margin-top:10px;
+}
+button.secondary{background:#e9eefc;color:var(--primary)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+ outline:3px solid #9aafff;outline-offset:2px;
+}
+.skill{margin:19px 0}
+.skill-head{display:flex;justify-content:space-between;gap:10px}
+input[type=range]{padding:0;accent-color:var(--primary)}
+.progress{
+ height:9px;background:#e8edf5;border-radius:10px;overflow:hidden;
+}
+.progress div{height:100%;background:var(--secondary);width:0%;transition:.3s}
+.result{
+ background:#edf8f5;border-left:4px solid var(--secondary);
+ padding:15px;border-radius:8px;margin-top:18px;
+}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:550px}
+th,td{padding:12px;border-bottom:1px solid var(--border);text-align:left}
+th{background:#f5f7fb}
+.tag{
+ display:inline-block;background:#edf1ff;color:var(--primary);
+ padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold;
+}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.step{
+ background:#f0f3ff;padding:15px 9px;text-align:center;
+ border-radius:10px;font-weight:600;
+}
+.step b{display:block;font-size:23px;color:var(--primary)}
+footer{text-align:center;color:var(--muted);padding:35px}
+@media(max-width:750px){
+ .hero,.grid{grid-template-columns:1fr}
+ .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media print{
+ header{background:#17243a!important;print-color-adjust:exact}
+ .nav,button,footer{display:none!important}
+ section{display:block!important;page-break-inside:avoid;margin-bottom:25px}
+ body{background:white}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <small>UNIDAD 7 · DESARROLLO DE COMPETENCIAS</small>
+ <h1>Mi evolución digital</h1>
+ <p>Plan Personal de Autogestión Digital. Reconoce tus capacidades,
+ identifica oportunidades y construye una estrategia para aprender continuamente.</p>
+</header>
+
+<main class="container">
+
+<div class="hero">
+ <div class="card highlight">
+  <span class="tag">PROYECTO INTEGRADOR</span>
+  <h2>De usuario tecnológico a gestor de mi propio aprendizaje.</h2>
+  <p>La transformación digital comienza cuando dejamos de utilizar
+  herramientas por costumbre y comenzamos a utilizarlas estratégicamente.</p>
+  <div class="stats">
+   <div class="stat"><strong>05</strong><small>Subtemas</small></div>
+   <div class="stat"><strong>01</strong><small>Plan personal</small></div>
+   <div class="stat"><strong>100%</strong><small>Protagonismo</small></div>
+  </div>
+ </div>
+ <div class="card">
+  <h3>Tu misión</h3>
+  <p>Construir un plan personal que te permita mejorar tus competencias digitales mediante objetivos, acciones y evidencias.</p>
+  <div class="result">
+   <strong>Pregunta central</strong>
+   <p>¿Qué puedo hacer hoy con la tecnología que antes no podía hacer?</p>
+  </div>
+ </div>
+</div>
+
+<nav class="nav">
+ <button class="active" data-tab="s1">7.1 Diagnóstico</button>
+ <button data-tab="s2">7.2 Áreas de mejora</button>
+ <button data-tab="s3">7.3 Plan de mejora</button>
+ <button data-tab="s4">7.4 Seguimiento</button>
+ <button data-tab="s5">7.5 Compromiso</button>
+</nav>
+
+<!-- 7.1 -->
+<section id="s1" class="active">
+ <div class="card">
+  <span class="tag">7.1 · ANALIZAR</span>
+  <h2>Diagnóstico personal de competencias digitales</h2>
+  <p class="subtitle">Descubre qué sabes hacer y qué necesitas fortalecer.</p>
+  <div class="field">
+   <label>Nombre del estudiante</label>
+   <input id="student" placeholder="Escribe tu nombre">
+  </div>
+  <h3>Autoevaluación de competencias</h3>
+  <p>Califica cada competencia del 1 al 5, según tu nivel actual.</p>
+  <div id="skills"></div>
+  <div class="progress"><div id="diagnosticBar"></div></div>
+  <div id="diagnosticResult" class="result">
+   Completa tu diagnóstico para conocer tus resultados.
+  </div>
+  <button class="action" onclick="evaluateSkills()">Evaluar mis competencias</button>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <h3>Reflexiona</h3>
+  <div class="field">
+   <label>¿Qué herramienta digital utilizas con mayor dominio?</label>
+   <input id="tool" placeholder="Ej. Excel, Canva, Python...">
+  </div>
+  <div class="field">
+   <label>¿Qué actividad digital todavía te resulta complicada?</label>
+   <textarea id="difficulty" placeholder="Describe tu experiencia..."></textarea>
+  </div>
+ </div>
+</section>
+
+<!-- 7.2 -->
+<section id="s2">
+ <div class="card">
+  <span class="tag">7.2 · EVALUAR</span>
+  <h2>Identificación de áreas de mejora</h2>
+  <p class="subtitle">Reconoce la distancia entre tu situación actual y tus metas.</p>
+  <div class="table-wrap">
+   <table>
+    <thead><tr><th>Competencia</th><th>Nivel actual (1-5)</th><th>Nivel deseado (1-5)</th><th>Brecha</th></tr></thead>
+    <tbody id="gapRows"></tbody>
+   </table>
+  </div>
+  <div class="result" id="gapResult">Completa los niveles para identificar tus principales oportunidades.</div>
+  <button class="action" onclick="analyzeGaps()">Analizar mis brechas</button>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <h3>Priorización personal</h3>
+  <label>¿Cuál es la competencia que más necesitas desarrollar?</label>
+  <input id="priority" placeholder="Escribe tu prioridad">
+  <label style="margin-top:12px">¿Por qué es importante mejorarla?</label>
+  <textarea id="priorityReason" placeholder="Explica cómo influye en tu vida académica o profesional."></textarea>
+ </div>
+</section>
+
+<!-- 7.3 -->
+<section id="s3">
+ <div class="card">
+  <span class="tag">7.3 · CREAR</span>
+  <h2>Diseño de mi plan de mejora</h2>
+  <p class="subtitle">Transforma una necesidad en un objetivo SMART.</p>
+  <div class="field">
+   <label>Competencia que desarrollaré</label>
+   <input id="objectiveSkill" placeholder="Ej. Análisis de datos con Excel">
+  </div>
+  <div class="field">
+   <label>Objetivo específico: ¿Qué quiero lograr?</label>
+   <textarea id="objective" placeholder="Describe el resultado que deseas alcanzar."></textarea>
+  </div>
+  <div class="grid">
+   <div class="field">
+    <label>¿Cómo mediré el resultado?</label>
+    <input id="measure" placeholder="Ej. Crear un dashboard funcional">
+   </div>
+   <div class="field">
+    <label>Fecha límite</label>
+    <input type="date" id="deadline">
+   </div>
+   <div class="field">
+    <label>Tiempo semanal (horas)</label>
+    <input type="number" id="hours" min="1" max="40" placeholder="Ej. 3">
+   </div>
+   <div class="field">
+    <label>Recurso principal</label>
+    <input id="resource" placeholder="Ej. Curso, tutorial, plataforma">
+   </div>
+  </div>
+  <div class="field">
+   <label>Actividades que realizaré</label>
+   <textarea id="activities" placeholder="1. Investigar...&#10;2. Practicar...&#10;3. Construir un proyecto..."></textarea>
+  </div>
+  <button class="action" onclick="createPlan()">Construir mi objetivo SMART</button>
+  <div id="smartResult" class="result">Tu objetivo aparecerá aquí.</div>
+ </div>
+</section>
+
+<!-- 7.4 -->
+<section id="s4">
+ <div class="card">
+  <span class="tag">7.4 · VERIFICAR Y ACTUAR</span>
+  <h2>Seguimiento y ajustes</h2>
+  <p class="subtitle">Mide tus avances y toma decisiones para mejorar.</p>
+  <div class="grid">
+   <div class="field">
+    <label>Actividad realizada</label>
+    <input id="task" placeholder="Ej. Terminar módulo de Excel">
+   </div>
+   <div class="field">
+    <label>Fecha de revisión</label>
+    <input type="date" id="reviewDate">
+   </div>
+  </div>
+  <div class="field">
+   <label>¿Qué aprendiste?</label>
+   <textarea id="learning" placeholder="Describe el aprendizaje obtenido..."></textarea>
+  </div>
+  <div class="field">
+   <label>¿Qué dificultad encontraste?</label>
+   <textarea id="obstacle" placeholder="Describe el obstáculo..."></textarea>
+  </div>
+  <div class="field">
+   <label>¿Qué ajuste implementarás?</label>
+   <textarea id="adjustment" placeholder="Describe tu siguiente acción..."></textarea>
+  </div>
+  <button class="action" onclick="addReview()">Registrar avance</button>
+  <h3>Bitácora de progreso</h3>
+  <div id="reviews"><p class="subtitle">Todavía no hay registros.</p></div>
+ </div>
+</section>
+
+<!-- 7.5 -->
+<section id="s5">
+ <div class="card">
+  <span class="tag">7.5 · CREAR</span>
+  <h2>Mi compromiso de aprendizaje continuo</h2>
+  <p class="subtitle">Aprender tecnología no es una meta que termina: es un proceso permanente.</p>
+  <div class="steps">
+   <div class="step"><b>01</b>Explorar</div>
+   <div class="step"><b>02</b>Aprender</div>
+   <div class="step"><b>03</b>Practicar</div>
+   <div class="step"><b>04</b>Evaluar</div>
+   <div class="step"><b>05</b>Actualizar</div>
+  </div>
+  <div class="field" style="margin-top:22px">
+   <label>¿Qué hábito digital incorporaré?</label>
+   <textarea id="habit" placeholder="Ej. Dedicar 30 minutos diarios a aprender una nueva herramienta."></textarea>
+  </div>
+  <div class="field">
+   <label>¿Cómo mantendré actualizados mis conocimientos?</label>
+   <textarea id="update" placeholder="Describe tus fuentes, cursos y comunidades de aprendizaje."></textarea>
+  </div>
+  <div class="field">
+   <label>Mi compromiso personal</label>
+   <textarea id="commitment" placeholder="Me comprometo a..."></textarea>
+  </div>
+  <button class="action" onclick="finish()">Generar mi compromiso</button>
+  <div id="finalResult" class="result">Tu compromiso aparecerá aquí.</div>
+ </div>
+</section>
+
+<div class="card" style="margin-top:22px">
+ <h3>Mi ruta de transformación digital</h3>
+ <p class="subtitle">El proceso completo de autogestión.</p>
+ <div class="steps">
+  <div class="step"><b>1</b>Diagnosticar</div>
+  <div class="step"><b>2</b>Identificar</div>
+  <div class="step"><b>3</b>Planificar</div>
+  <div class="step"><b>4</b>Evaluar</div>
+  <div class="step"><b>5</b>Continuar</div>
+ </div>
+ <button class="action" onclick="window.print()">Imprimir mi trabajo / Guardar PDF</button>
+ <button class="action secondary" onclick="exportData()">Exportar mi información JSON</button>
+</div>
+
+</main>
+
+<footer>
+ Unidad 7 · Plan Personal de Autogestión Digital<br>
+ Aprender, adaptarse y evolucionar continuamente.
+</footer>
+
+<script>
+const competencies = [
+ "Alfabetización y búsqueda de información",
+ "Comunicación y colaboración digital",
+ "Creación de contenidos digitales",
+ "Seguridad y privacidad digital",
+ "Resolución de problemas tecnológicos",
+ "Inteligencia artificial y pensamiento crítico"
+];
+
+const scores = {};
+const skills = document.getElementById("skills");
+
+competencies.forEach((name,i)=>{
+ scores[i]=1;
+ skills.innerHTML += `
+ <div class="skill">
+  <div class="skill-head">
+   <label>${name}</label>
+   <strong id="value${i}">1/5</strong>
+  </div>
+  <input type="range" min="1" max="5" value="1" id="score${i}"
+   oninput="scores[${i}]=+this.value;document.getElementById('value${i}').textContent=this.value+'/5'">
+ </div>`;
+});
+
+const gapRows=document.getElementById("gapRows");
+competencies.forEach((name,i)=>{
+ gapRows.innerHTML+=`
+ <tr>
+ <td>${name}</td>
+ <td><select id="current${i}">${[1,2,3,4,5].map(n=>`<option>${n}</option>`).join("")}</select></td>
+ <td><select id="desired${i}">${[1,2,3,4,5].map(n=>`<option ${n===5?'selected':''}>${n}</option>`).join("")}</select></td>
+ <td id="gap${i}">—</td>
+ </tr>`;
+});
+
+function evaluateSkills(){
+ let total=Object.values(scores).reduce((a,b)=>a+b,0);
+ let avg=total/competencies.length;
+ document.getElementById("diagnosticBar").style.width=(total/30*100)+"%";
+ document.getElementById("diagnosticResult").innerHTML=
+ `<strong>Resultado: ${avg.toFixed(2)} / 5</strong><br>
+ ${avg<2.5?"Necesitas fortalecer varias competencias digitales.":avg<4?"Tienes una base digital que puedes seguir desarrollando.":"Presentas un nivel sólido de competencias. Busca nuevos retos."}
+ <br>Recuerda: es una autoevaluación, no una certificación de dominio.`;
+}
+
+function analyzeGaps(){
+ let gaps=[];
+ competencies.forEach((name,i)=>{
+ let c=+document.getElementById("current"+i).value;
+ let d=+document.getElementById("desired"+i).value;
+ let gap=Math.max(0,d-c);
+ document.getElementById("gap"+i).textContent=gap;
+ gaps.push({name,gap});
+ });
+ gaps.sort((a,b)=>b.gap-a.gap);
+ let top=gaps.filter(x=>x.gap>0).slice(0,3);
+ document.getElementById("gapResult").innerHTML=
+ top.length?"<strong>Tus principales oportunidades:</strong><br>"+top.map(x=>x.name+" (brecha: "+x.gap+")").join("<br>"):
+ "¡Excelente! Tus niveles actuales coinciden con tus metas. Puedes establecer nuevos desafíos.";
+}
+
+function val(id){
+ return document.getElementById(id).value.trim();
+}
+function createPlan(){
+ if(!val("objectiveSkill")||!val("objective")||!val("measure")||!val("deadline")){
+ alert("Completa la competencia, objetivo, indicador y fecha límite.");
+ return;
+ }
+ document.getElementById("smartResult").innerHTML=`
+ <strong>Mi objetivo de mejora</strong>
+ <p>${val("objective")}</p>
+ <strong>Competencia:</strong> ${val("objectiveSkill")}<br>
+ <strong>Indicador:</strong> ${val("measure")}<br>
+ <strong>Fecha límite:</strong> ${val("deadline")}<br>
+ <strong>Dedicación semanal:</strong> ${val("hours")||"Por definir"} horas<br>
+ <strong>Recurso:</strong> ${val("resource")||"Por definir"}<br>
+ <strong>Actividades:</strong><p>${val("activities")||"Por definir"}</p>
+ <small>Revisa que el objetivo sea específico, medible, alcanzable, relevante y temporal.</small>`;
+}
+
+const reviews=[];
+function addReview(){
+ if(!val("task")||!val("learning")){
+ alert("Indica una actividad y qué aprendiste.");
+ return;
+ }
+ reviews.push({
+ task:val("task"),date:val("reviewDate"),
+ learning:val("learning"),obstacle:val("obstacle"),
+ adjustment:val("adjustment")
+ });
+ document.getElementById("reviews").innerHTML=reviews.map((r,i)=>`
+ <div class="result">
+ <strong>${i+1}. ${escapeHTML(r.task)}</strong>
+ <small> · ${escapeHTML(r.date)}</small>
+ <p><b>Aprendizaje:</b> ${escapeHTML(r.learning)}</p>
+ <p><b>Dificultad:</b> ${escapeHTML(r.obstacle||"No registrada")}</p>
+ <p><b>Ajuste:</b> ${escapeHTML(r.adjustment||"No registrado")}</p>
+ </div>`).join("");
+ ["task","reviewDate","learning","obstacle","adjustment"].forEach(id=>document.getElementById(id).value="");
+}
+
+function escapeHTML(s){
+ return String(s).replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ })[c]);
+}
+
+function finish(){
+ if(!val("commitment")){
+ alert("Escribe tu compromiso personal.");
+ return;
+ }
+ document.getElementById("finalResult").innerHTML=`
+ <h3>Mi compromiso de evolución digital</h3>
+ <p><b>Hábito:</b> ${escapeHTML(val("habit")||"Por definir")}</p>
+ <p><b>Actualización:</b> ${escapeHTML(val("update")||"Por definir")}</p>
+ <p>${escapeHTML(val("commitment"))}</p>
+ <strong>${escapeHTML(val("student")||"Estudiante")}</strong>
+ <p>El aprendizaje continuo es una responsabilidad personal.</p>`;
+}
+
+document.querySelectorAll(".nav button").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.remove("active"));
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  btn.classList.add("active");
+  document.getElementById(btn.dataset.tab).classList.add("active");
+ });
+});
+
+function exportData(){
+ const data={
+  student:val("student"),scores,
+  reflections:{tool:val("tool"),difficulty:val("difficulty")},
+  priority:val("priority"),priorityReason:val("priorityReason"),
+  plan:{
+   skill:val("objectiveSkill"),objective:val("objective"),
+   measure:val("measure"),deadline:val("deadline"),
+   hours:val("hours"),resource:val("resource"),activities:val("activities")
+  },
+  reviews,
+  commitment:{
+   habit:val("habit"),update:val("update"),text:val("commitment")
+  }
+ };
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement("a");
+ a.href=url;a.download="mi-evolucion-digital.json";
+ a.click();URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
